@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
-  server: 144.31.18.183
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 868f8edb-1dad-4ce5-bb3a-57eee507650b
-  tls: true
-  reality-opts:
-    public-key: KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8
-    short-id: a7c29e15f40b8d63
-  servername: lv1front.alexdevtool.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   server: 195.123.213.28
   port: 443
   udp: true
@@ -32,6 +17,106 @@ proxies:
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  server: 104.252.127.58
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+  server: 94.183.190.163
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
+  server: 188.253.23.41
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+  server: 185.58.115.45
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
+  server: 217.60.60.38
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
+  server: s3.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: s3.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
+  server: dl.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: dl.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +124,12 @@ proxy-groups:
   - AUTO
   - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,5 +137,11 @@ proxy-groups:
   proxies:
   - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 06 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 07 - xiaohe
+  - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaohe
 rules:
 - MATCH,PROXIES
