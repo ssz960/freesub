@@ -5,33 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 217.30.10.44
-  port: 9071
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 31.77.75.78.sslip.io
-  port: 8388
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 45.198.0.190
-  port: 8443
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 31.59.159.25
   port: 443
   udp: true
@@ -44,21 +17,8 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 45.198.0.190
-  port: 2224
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: plk.milas.click
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 31.59.159.23
   port: 443
   udp: true
   type: vless
@@ -69,8 +29,21 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
+  server: 31.59.159.21
+  port: 443
+  udp: true
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
   server: 31.59.159.27
   port: 443
   udp: true
@@ -82,24 +55,13 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
-  server: 178.95.224.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
-  server: 31.59.159.25
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 31.59.159.22
   port: 443
   udp: true
   type: vless
-  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
+  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -107,7 +69,7 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
   server: 31.59.159.31
   port: 443
   udp: true
@@ -120,26 +82,65 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
   client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 07 - xiaohe
+  server: 178.95.224.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 09 - xiaohe
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+  server: 45.198.0.190
+  port: 8443
+  udp: true
+  type: vless
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
+    short-id: cd
+  servername: www.nvidia.com
+  client-fingerprint: ''
 - name: 🇵🇱 波兰 (Poland) 11 - xiaohe
-  server: 188.130.233.23
-  port: 8506
+  server: 45.198.0.190
+  port: 2224
   udp: true
   type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
   flow: xtls-rprx-vision
   tls: true
-  servername: loravu.karzino-connected.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 12 - xiaohe
-  server: 188.130.139.13
-  port: 8506
-  udp: true
-  type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: figuno.karzino-connected.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
+    short-id: cd
+  servername: www.nvidia.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -157,7 +158,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
   - 🇵🇱 波兰 (Poland) 10 - xiaohe
   - 🇵🇱 波兰 (Poland) 11 - xiaohe
-  - 🇵🇱 波兰 (Poland) 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -174,6 +174,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 - xiaohe
   - 🇵🇱 波兰 (Poland) 10 - xiaohe
   - 🇵🇱 波兰 (Poland) 11 - xiaohe
-  - 🇵🇱 波兰 (Poland) 12 - xiaohe
 rules:
 - MATCH,PROXIES
